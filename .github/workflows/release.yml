@@ -1,0 +1,31 @@
+name: Release CLI
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: swift test
+      - name: Confirm no game content is present
+        run: ./scripts/check-no-game-content.sh
+      - name: Build Apple Silicon CLI
+        run: |
+          swift build -c release --arch arm64
+          mkdir -p dist/Astroneer-on-macOS
+          cp "$(swift build -c release --arch arm64 --show-bin-path)/astroneer-macos" dist/Astroneer-on-macOS/
+          codesign --force --sign - dist/Astroneer-on-macOS/astroneer-macos
+          cp README.md LICENSE THIRD_PARTY_NOTICES.md Dependencies.lock.json dist/Astroneer-on-macOS/
+          ditto --norsrc --noextattr -c -k --keepParent dist/Astroneer-on-macOS Astroneer-on-macOS.zip
+      - name: Publish
+        uses: softprops/action-gh-release@v2
+        with:
+          files: Astroneer-on-macOS.zip
+          generate_release_notes: true

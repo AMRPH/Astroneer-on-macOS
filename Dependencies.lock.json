@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "dependencies": [
+    {
+      "name": "Sikarugir wrapper template",
+      "version": "1.0.11",
+      "file": "Template-1.0.11.tar.xz",
+      "url": "https://github.com/Sikarugir-App/Wrapper/releases/download/v1.0/Template-1.0.11.tar.xz",
+      "sha256": "9fa15479e7ff6abd99c1d07be285fb95f41fc6991586502427152b1f7d6ccb8a"
+    },
+    {
+      "name": "Whisky Wine runtime",
+      "version": "Wine 11.19 / Whisky 4.8.11",
+      "file": "Whisky-Libraries-v4.8.11.tar.gz",
+      "url": "https://github.com/frankea/Whisky/releases/download/v4.8.11/Libraries.tar.gz",
+      "sha256": "3eaf9e3679942b614ad7360ee99edbdb4fd4e053653d1adefa680b3d4307b852"
+    },
+    {
+      "name": "7-Zip archive helper",
+      "version": "26.02",
+      "file": "7z2602-mac.tar.xz",
+      "url": "https://github.com/ip7z/7zip/releases/download/26.02/7z2602-mac.tar.xz",
+      "sha256": "1cf6760579502f87e591ff5c73a005ec50b3e4d6f507e8b038382d563c3175b9"
+    },
+    {
+      "name": "Valve Steam installer",
+      "version": "2026-08-05",
+      "file": "SteamSetup.exe",
+      "url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+      "sha256": "7d3654531c32d941b8cae81c4137fc542172bfa9635f169cb392f245a0a12bcb",
+      "usage": "Downloaded and verified by the generated Steam wrapper on first launch"
+    },
+    {
+      "name": "ASTRONEER Steam client icon",
+      "version": "361420",
+      "file": "Astroneer.ico",
+      "url": "https://shared.fastly.steamstatic.com/community_assets/images/apps/361420/4988749c9eac9dffec5ef052bec757b4d3aa2bf0.ico",
+      "sha256": "3bb3e0d3b927b00e5db274b40c1874b7d9c9b461a5b7c516d53633e265c2972f"
+    }
+  ]
+}
